@@ -1292,10 +1292,10 @@
     "isWaiverOrderEdited": false,
     "latestScoringPeriod": 12,
     "previousSeasons": [],
-    "standingsUpdateDate": 1795939403890,
+    "standingsUpdateDate": 1796026446234,
     "teamsJoined": 12,
     "transactionScoringPeriod": 12,
-    "waiverLastExecutionDate": 1795939403542,
+    "waiverLastExecutionDate": 1796026445664,
     "waiverProcessStatus": {
       "2026-08-25T07:04:57.384+00:00": 3,
       "2026-09-11T07:17:15.646+00:00": 1,
@@ -1901,7 +1901,7 @@
     },
     {
       "abbrev": "DDT",
-      "currentProjectedRank": 4,
+      "currentProjectedRank": 3,
       "divisionId": 0,
       "draftDayProjectedRank": 2,
       "draftStrategy": {},
@@ -2190,7 +2190,7 @@
     },
     {
       "abbrev": "CAm",
-      "currentProjectedRank": 3,
+      "currentProjectedRank": 4,
       "divisionId": 0,
       "draftDayProjectedRank": 10,
       "draftStrategy": {},
@@ -2540,7 +2540,7 @@
       "transactionCounter": {
         "acquisitionBudgetSpent": 0,
         "acquisitions": 4,
-        "drops": 5,
+        "drops": 6,
         "matchupAcquisitionTotals": {
           "2": 1,
           "4": 1,
