@@ -5,7 +5,7 @@
   },
   "gameId": 1,
   "id": 829453220,
-  "scoringPeriodId": 12,
+  "scoringPeriodId": 13,
   "seasonId": 2026,
   "segmentId": 0,
   "settings": {
@@ -653,7 +653,7 @@
     "activatedDate": 1787332976997,
     "createdAsLeagueType": 3,
     "currentLeagueType": 3,
-    "currentMatchupPeriod": 12,
+    "currentMatchupPeriod": 13,
     "finalScoringPeriod": 17,
     "firstScoringPeriod": 1,
     "isActive": true,
@@ -663,12 +663,12 @@
     "isToBeDeleted": false,
     "isViewable": false,
     "isWaiverOrderEdited": false,
-    "latestScoringPeriod": 12,
+    "latestScoringPeriod": 13,
     "previousSeasons": [],
-    "standingsUpdateDate": 1796026446234,
+    "standingsUpdateDate": 1796199993083,
     "teamsJoined": 12,
-    "transactionScoringPeriod": 12,
-    "waiverLastExecutionDate": 1796026445664,
+    "transactionScoringPeriod": 13,
+    "waiverLastExecutionDate": 1796199992954,
     "waiverProcessStatus": {
       "2026-08-25T07:04:57.384+00:00": 3,
       "2026-09-11T07:17:15.646+00:00": 1,
@@ -695,7 +695,8 @@
       "2026-11-18T08:10:20.642+00:00": 7,
       "2026-11-19T08:00:54.621+00:00": 1,
       "2026-11-25T08:41:33.411+00:00": 6,
-      "2026-11-26T08:56:08.509+00:00": 1
+      "2026-11-26T08:56:08.509+00:00": 1,
+      "2026-12-02T08:26:32.954+00:00": 9
     }
   }
 }
