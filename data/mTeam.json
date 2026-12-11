@@ -1292,10 +1292,10 @@
     "isWaiverOrderEdited": false,
     "latestScoringPeriod": 14,
     "previousSeasons": [],
-    "standingsUpdateDate": 1796803908645,
+    "standingsUpdateDate": 1796892819694,
     "teamsJoined": 12,
     "transactionScoringPeriod": 14,
-    "waiverLastExecutionDate": 1796803908064,
+    "waiverLastExecutionDate": 1796892819539,
     "waiverProcessStatus": {
       "2026-08-25T07:04:57.384+00:00": 3,
       "2026-09-11T07:17:15.646+00:00": 1,
@@ -2281,7 +2281,7 @@
           "10": 1
         },
         "misc": 0,
-        "moveToActive": 48,
+        "moveToActive": 49,
         "moveToIR": 3,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -2557,7 +2557,7 @@
         },
         "misc": 0,
         "moveToActive": 40,
-        "moveToIR": 1,
+        "moveToIR": 2,
         "paid": 0.0,
         "teamCharges": 0.0,
         "trades": 2
@@ -2993,7 +2993,7 @@
           "13": 1
         },
         "misc": 0,
-        "moveToActive": 60,
+        "moveToActive": 64,
         "moveToIR": 1,
         "paid": 0.0,
         "teamCharges": 0.0,
