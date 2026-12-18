@@ -1292,10 +1292,10 @@
     "isWaiverOrderEdited": false,
     "latestScoringPeriod": 15,
     "previousSeasons": [],
-    "standingsUpdateDate": 1797498279614,
+    "standingsUpdateDate": 1797584152130,
     "teamsJoined": 12,
     "transactionScoringPeriod": 15,
-    "waiverLastExecutionDate": 1797498279481,
+    "waiverLastExecutionDate": 1797584151914,
     "waiverProcessStatus": {
       "2026-08-25T07:04:57.384+00:00": 3,
       "2026-09-11T07:17:15.646+00:00": 1,
@@ -1980,8 +1980,8 @@
       "tradeBlock": {},
       "transactionCounter": {
         "acquisitionBudgetSpent": 0,
-        "acquisitions": 8,
-        "drops": 8,
+        "acquisitions": 9,
+        "drops": 9,
         "matchupAcquisitionTotals": {
           "2": 1,
           "7": 1,
@@ -1989,10 +1989,11 @@
           "10": 1,
           "11": 1,
           "12": 2,
-          "14": 1
+          "14": 1,
+          "15": 1
         },
         "misc": 0,
-        "moveToActive": 33,
+        "moveToActive": 34,
         "moveToIR": 1,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -2125,8 +2126,8 @@
       },
       "transactionCounter": {
         "acquisitionBudgetSpent": 0,
-        "acquisitions": 60,
-        "drops": 59,
+        "acquisitions": 61,
+        "drops": 60,
         "matchupAcquisitionTotals": {
           "2": 2,
           "3": 5,
@@ -2141,10 +2142,10 @@
           "12": 2,
           "13": 3,
           "14": 2,
-          "15": 1
+          "15": 2
         },
         "misc": 0,
-        "moveToActive": 98,
+        "moveToActive": 101,
         "moveToIR": 2,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -2838,8 +2839,8 @@
       "tradeBlock": {},
       "transactionCounter": {
         "acquisitionBudgetSpent": 0,
-        "acquisitions": 33,
-        "drops": 30,
+        "acquisitions": 34,
+        "drops": 31,
         "matchupAcquisitionTotals": {
           "2": 2,
           "3": 1,
@@ -2854,10 +2855,10 @@
           "12": 1,
           "13": 2,
           "14": 5,
-          "15": 1
+          "15": 2
         },
         "misc": 0,
-        "moveToActive": 68,
+        "moveToActive": 69,
         "moveToIR": 5,
         "paid": 0.0,
         "teamCharges": 0.0,
