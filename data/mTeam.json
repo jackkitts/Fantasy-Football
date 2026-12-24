@@ -1292,10 +1292,10 @@
     "isWaiverOrderEdited": false,
     "latestScoringPeriod": 16,
     "previousSeasons": [],
-    "standingsUpdateDate": 1798014083142,
+    "standingsUpdateDate": 1798103250492,
     "teamsJoined": 12,
     "transactionScoringPeriod": 16,
-    "waiverLastExecutionDate": 1798014082739,
+    "waiverLastExecutionDate": 1798103250422,
     "waiverProcessStatus": {
       "2026-08-25T07:04:57.384+00:00": 3,
       "2026-09-11T07:17:15.646+00:00": 1,
@@ -1326,7 +1326,8 @@
       "2026-12-02T08:26:32.954+00:00": 9,
       "2026-12-09T08:11:48.064+00:00": 7,
       "2026-12-16T09:04:28.005+00:00": 5,
-      "2026-12-23T08:21:22.739+00:00": 5
+      "2026-12-23T08:21:22.739+00:00": 5,
+      "2026-12-24T09:07:30.422+00:00": 1
     }
   },
   "teams": [
@@ -1476,7 +1477,7 @@
         "125": 0.0,
         "63": 0.0
       },
-      "waiverRank": 9
+      "waiverRank": 8
     },
     {
       "abbrev": "KIRK",
@@ -2050,7 +2051,7 @@
         "125": 0.0,
         "63": 0.0
       },
-      "waiverRank": 11
+      "waiverRank": 10
     },
     {
       "abbrev": "JACK",
@@ -2149,7 +2150,7 @@
           "16": 2
         },
         "misc": 0,
-        "moveToActive": 102,
+        "moveToActive": 104,
         "moveToIR": 2,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -2203,7 +2204,7 @@
         "125": 0.0,
         "63": 0.0
       },
-      "waiverRank": 12
+      "waiverRank": 11
     },
     {
       "abbrev": "CAm",
@@ -2346,7 +2347,7 @@
         "125": 0.0,
         "63": 0.0
       },
-      "waiverRank": 10
+      "waiverRank": 9
     },
     {
       "abbrev": "LLT",
@@ -2567,7 +2568,7 @@
           "6": 1
         },
         "misc": 0,
-        "moveToActive": 41,
+        "moveToActive": 43,
         "moveToIR": 2,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -2621,7 +2622,7 @@
         "125": 0.0,
         "63": 0.0
       },
-      "waiverRank": 8
+      "waiverRank": 7
     },
     {
       "abbrev": "RT",
@@ -2769,7 +2770,7 @@
         "125": 0.0,
         "63": 0.0
       },
-      "waiverRank": 7
+      "waiverRank": 6
     },
     {
       "abbrev": "PW",
@@ -2844,8 +2845,8 @@
       "tradeBlock": {},
       "transactionCounter": {
         "acquisitionBudgetSpent": 0,
-        "acquisitions": 34,
-        "drops": 32,
+        "acquisitions": 35,
+        "drops": 33,
         "matchupAcquisitionTotals": {
           "2": 2,
           "3": 1,
@@ -2860,7 +2861,8 @@
           "12": 1,
           "13": 2,
           "14": 5,
-          "15": 2
+          "15": 2,
+          "16": 1
         },
         "misc": 0,
         "moveToActive": 73,
@@ -2917,7 +2919,7 @@
         "125": 0.0,
         "63": 0.0
       },
-      "waiverRank": 6
+      "waiverRank": 12
     },
     {
       "abbrev": "WWW",
